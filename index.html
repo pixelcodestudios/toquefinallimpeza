@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toque Final Limpeza — Limpeza residencial, comercial e pós-obras em Portugal</title>
+<meta name="description" content="Toque Final Limpeza — serviços profissionais de limpeza residencial, comercial e pós-obras em Portugal. Peça já o seu orçamento.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F2A43;
+    --ink-2:#123453;
+    --blue:#2C5F8A;
+    --blue-deep:#1D4568;
+    --blue-soft:#6C9BC0;
+    --sand:#C9A876;
+    --sand-deep:#B08F5E;
+    --bg:#FAFAF8;
+    --panel:#EAF0F5;
+    --panel-2:#E1E9F0;
+    --ink-soft:#48586A;
+    --ink-faint:#7C8B9A;
+    --white:#FFFFFF;
+    --radius:2px;
+    --ease:cubic-bezier(.65,0,.35,1);
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Manrope',sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;margin:0;line-height:1.08;}
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  :focus-visible{outline:2px solid var(--sand-deep);outline-offset:3px;}
+
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  .eyebrow{
+    font-size:12px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--sand-deep);
+    font-weight:700;
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--sand-deep);display:inline-block;}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(250,250,248,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(15,42,67,.08);
+    transition:background .3s var(--ease);
+  }
+  .nav{
+    max-width:1180px;margin:0 auto;padding:18px 32px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{
+    font-family:'Fraunces',serif;font-size:21px;font-weight:500;letter-spacing:.01em;
+    display:flex;flex-direction:column;line-height:1;
+  }
+  .logo span{
+    font-family:'Manrope',sans-serif;font-size:9px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--sand-deep);font-weight:700;margin-top:5px;
+  }
+  .nav-links{display:flex;align-items:center;gap:36px;}
+  .nav-links a{
+    font-size:14px;font-weight:600;color:var(--ink-2);position:relative;padding:4px 0;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--sand-deep);
+    transition:width .3s var(--ease);
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:var(--white);
+    padding:11px 20px;font-size:13px;font-weight:700;letter-spacing:.02em;
+    border-radius:var(--radius);
+    transition:background .25s var(--ease), transform .25s var(--ease);
+  }
+  .nav-cta:hover{background:var(--blue-deep);transform:translateY(-1px);}
+  .burger{display:none;flex-direction:column;gap:5px;width:26px;}
+  .burger span{height:2px;background:var(--ink);width:100%;transition:.3s;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:150px 0 100px;
+    position:relative;
+  }
+  .hero .wrap{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(38px,5vw,58px);
+    color:var(--ink);
+    max-width:600px;
+  }
+  .hero h1 em{
+    font-style:italic;color:var(--blue-deep);
+  }
+  .hero .sub{
+    margin-top:26px;font-size:17px;line-height:1.65;color:var(--ink-soft);max-width:460px;
+  }
+  .hero-actions{display:flex;gap:16px;margin-top:38px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:16px 28px;font-size:14px;font-weight:700;letter-spacing:.01em;
+    border-radius:var(--radius);transition:transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease);
+  }
+  .btn-primary{background:var(--ink);color:var(--white);}
+  .btn-primary:hover{background:var(--blue-deep);transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(15,42,67,.5);}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid rgba(15,42,67,.25);}
+  .btn-ghost:hover{border-color:var(--ink);transform:translateY(-2px);}
+  .btn-gold{background:var(--sand);color:var(--ink);}
+  .btn-gold:hover{background:var(--sand-deep);transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(201,168,118,.6);}
+
+  .hero-visual{
+    position:relative;
+    aspect-ratio:4/5;
+    border-radius:var(--radius);
+    overflow:hidden;
+    background:linear-gradient(165deg,var(--ink) 0%,var(--blue-deep) 55%,var(--blue) 100%);
+    box-shadow:0 40px 60px -30px rgba(15,42,67,.35);
+  }
+  .hero-lines{
+    position:absolute;inset:0;
+    background-image:repeating-linear-gradient(115deg, rgba(255,255,255,.05) 0px, rgba(255,255,255,.05) 1px, transparent 1px, transparent 34px);
+  }
+  .hero-panel{
+    position:absolute;background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);
+    opacity:0;
+    animation:panelIn .9s var(--ease) forwards;
+  }
+  .hero-panel.p1{width:64%;height:38%;top:12%;left:8%;animation-delay:.3s;}
+  .hero-panel.p2{width:46%;height:26%;bottom:16%;left:14%;animation-delay:.55s;background:rgba(255,255,255,.1);}
+  .hero-panel.p3{width:34%;height:44%;top:22%;right:8%;animation-delay:.8s;}
+  @keyframes panelIn{
+    from{opacity:0;transform:translateY(18px);}
+    to{opacity:1;transform:translateY(0);}
+  }
+  .wipe-veil{
+    position:absolute;inset:0;
+    background:linear-gradient(120deg,var(--panel) 0%,var(--panel-2) 55%,var(--panel) 100%);
+    transform-origin:right;
+    animation:wipeAway 1.8s .5s var(--ease) forwards;
+  }
+  .wipe-veil::after{
+    content:"";position:absolute;top:0;right:-2px;bottom:0;width:6px;
+    background:linear-gradient(180deg,var(--sand),var(--sand-deep));
+    box-shadow:0 0 24px 4px rgba(201,168,118,.7);
+  }
+  @keyframes wipeAway{
+    to{transform:scaleX(0);}
+  }
+  .hero-tag{
+    position:absolute;left:24px;bottom:24px;
+    background:rgba(250,250,248,.92);backdrop-filter:blur(6px);
+    padding:14px 18px;border-radius:var(--radius);
+    display:flex;align-items:center;gap:12px;
+    box-shadow:0 10px 30px -10px rgba(15,42,67,.25);
+    opacity:0;animation:fadeUp .7s 2.1s var(--ease) forwards;
+  }
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+  .hero-tag .dot{width:8px;height:8px;border-radius:50%;background:var(--sand-deep);flex-shrink:0;}
+  .hero-tag strong{display:block;font-size:13px;font-weight:800;}
+  .hero-tag small{display:block;font-size:12px;color:var(--ink-faint);margin-top:2px;}
+
+  /* ---------- SOBRE ---------- */
+  .about{padding:110px 0;}
+  .about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start;}
+  .about h2{font-size:clamp(30px,3.4vw,42px);margin-top:16px;max-width:420px;}
+  .about-lead{margin-top:22px;font-size:16px;line-height:1.7;color:var(--ink-soft);max-width:430px;}
+  .value-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid rgba(15,42,67,.1);}
+  .value-item{
+    padding:26px 0;border-bottom:1px solid rgba(15,42,67,.1);
+  }
+  .value-item:nth-child(odd){padding-right:24px;border-right:1px solid rgba(15,42,67,.1);}
+  .value-item:nth-child(even){padding-left:24px;}
+  .value-item strong{
+    font-family:'Fraunces',serif;font-size:19px;font-weight:500;display:block;margin-bottom:8px;
+  }
+  .value-item p{font-size:14px;color:var(--ink-soft);line-height:1.6;}
+
+  /* ---------- SERVIÇOS ---------- */
+  .services{padding:100px 0 120px;background:var(--panel);}
+  .section-head{max-width:560px;margin-bottom:60px;}
+  .section-head h2{font-size:clamp(30px,3.4vw,42px);margin-top:16px;}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(15,42,67,.1);border:1px solid rgba(15,42,67,.1);}
+  .service-card{
+    background:var(--bg);padding:44px 34px;
+    display:flex;flex-direction:column;gap:18px;
+    transition:background .3s var(--ease);
+  }
+  .service-card:hover{background:var(--white);}
+  .service-icon{
+    width:46px;height:46px;
+    display:flex;align-items:center;justify-content:center;
+    color:var(--blue-deep);
+  }
+  .service-tag{
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand-deep);font-weight:800;
+  }
+  .service-card h3{font-size:23px;font-weight:500;}
+  .service-card p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);}
+  .service-card .learn{
+    margin-top:auto;font-size:13px;font-weight:700;color:var(--ink);
+    display:inline-flex;align-items:center;gap:8px;padding-top:6px;
+  }
+  .service-card .learn svg{transition:transform .25s var(--ease);}
+  .service-card:hover .learn svg{transform:translateX(5px);}
+
+  /* ---------- DIFERENCIAIS ---------- */
+  .why{padding:120px 0;position:relative;background:var(--ink);color:var(--white);overflow:hidden;}
+  .why::before{
+    content:"";position:absolute;top:-30%;right:-10%;width:60%;height:160%;
+    background:radial-gradient(circle,rgba(108,155,192,.18) 0%,transparent 70%);
+  }
+  .why .wrap{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;}
+  .why .eyebrow{color:var(--sand);}
+  .why .eyebrow::before{background:var(--sand);}
+  .why h2{font-size:clamp(30px,3.4vw,42px);color:var(--white);margin-top:16px;max-width:400px;}
+  .why-lead{margin-top:20px;color:rgba(255,255,255,.65);font-size:15.5px;line-height:1.7;max-width:380px;}
+  .why-list{display:flex;flex-direction:column;gap:0;}
+  .why-item{
+    display:flex;gap:20px;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .why-item:first-child{padding-top:0;}
+  .why-mark{
+    flex-shrink:0;width:28px;height:28px;border-radius:50%;
+    border:1px solid var(--sand);display:flex;align-items:center;justify-content:center;
+    margin-top:2px;
+  }
+  .why-item strong{font-size:16.5px;font-weight:700;display:block;margin-bottom:4px;}
+  .why-item p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.6;}
+
+  /* ---------- CTA ---------- */
+  .cta{
+    padding:110px 0;text-align:center;background:linear-gradient(180deg,var(--bg) 0%,var(--panel) 100%);
+  }
+  .cta .eyebrow{justify-content:center;}
+  .cta h2{font-size:clamp(32px,4.4vw,54px);max-width:720px;margin:18px auto 0;}
+  .cta h2 em{font-style:italic;color:var(--blue-deep);}
+  .cta p{margin:22px auto 0;max-width:480px;color:var(--ink-soft);font-size:16px;line-height:1.65;}
+  .cta .btn{margin-top:38px;padding:19px 40px;font-size:15px;}
+
+  /* ---------- INSTAGRAM ---------- */
+  .insta{padding:110px 0;}
+  .insta-head{
+    display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:50px;flex-wrap:wrap;
+  }
+  .insta-head h2{font-size:clamp(28px,3.2vw,38px);margin-top:16px;max-width:460px;}
+  .insta-handle{
+    display:flex;align-items:center;gap:14px;
+  }
+  .insta-handle .ic{
+    width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--white);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .insta-handle strong{display:block;font-size:15px;}
+  .insta-handle span{display:block;font-size:13px;color:var(--ink-faint);}
+  .insta-panel{
+    position:relative;overflow:hidden;border-radius:var(--radius);
+    background:linear-gradient(135deg,var(--ink) 0%,var(--blue-deep) 100%);
+    padding:56px 48px;
+    display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap;
+  }
+  .insta-panel-lines{
+    position:absolute;inset:0;
+    background-image:repeating-linear-gradient(115deg, rgba(255,255,255,.04) 0px, rgba(255,255,255,.04) 1px, transparent 1px, transparent 30px);
+  }
+  .insta-panel > *{position:relative;}
+  .insta-panel-text strong{
+    display:block;font-family:'Fraunces',serif;font-size:26px;color:var(--white);font-weight:500;margin-bottom:10px;
+  }
+  .insta-panel-text span{display:block;font-size:14.5px;color:rgba(255,255,255,.6);max-width:360px;line-height:1.6;}
+  .insta-mark{
+    width:64px;height:64px;border-radius:50%;border:1px solid rgba(255,255,255,.25);
+    display:flex;align-items:center;justify-content:center;color:var(--sand);flex-shrink:0;
+  }
+  .insta-cta{margin-top:0;}
+
+  /* ---------- CONTACTO ---------- */
+  .contact{padding:110px 0;background:var(--panel);}
+  .contact .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;}
+  .contact h2{font-size:clamp(30px,3.4vw,42px);margin-top:16px;}
+  .contact-lead{margin-top:20px;font-size:15.5px;color:var(--ink-soft);line-height:1.7;max-width:360px;}
+  .contact-methods{margin-top:38px;display:flex;flex-direction:column;gap:20px;}
+  .contact-method{
+    display:flex;align-items:center;gap:16px;padding:18px 20px;background:var(--bg);border-radius:var(--radius);
+    transition:transform .25s var(--ease), box-shadow .25s var(--ease);
+  }
+  .contact-method:hover{transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(15,42,67,.25);}
+  .contact-method .ic{
+    width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--white);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .contact-method strong{font-size:14.5px;display:block;}
+  .contact-method span{font-size:13px;color:var(--ink-faint);}
+
+  .form-panel{background:var(--bg);padding:44px;border-radius:var(--radius);box-shadow:0 30px 60px -30px rgba(15,42,67,.2);}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .field{margin-bottom:20px;}
+  .field label{display:block;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-2);margin-bottom:8px;}
+  .field input, .field select, .field textarea{
+    width:100%;padding:13px 14px;border:1px solid rgba(15,42,67,.18);border-radius:var(--radius);
+    font-family:inherit;font-size:14.5px;color:var(--ink);background:var(--white);
+    transition:border-color .25s var(--ease);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{border-color:var(--blue-deep);outline:none;}
+  .field textarea{resize:vertical;min-height:100px;}
+  .form-panel .btn{width:100%;justify-content:center;margin-top:6px;padding:17px;}
+  .form-note{font-size:12.5px;color:var(--ink-faint);margin-top:14px;text-align:center;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:rgba(255,255,255,.75);padding:70px 0 30px;}
+  .footer-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:60px;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.12);}
+  .footer-brand .logo-f{font-family:'Fraunces',serif;font-size:24px;color:var(--white);font-weight:500;}
+  .footer-brand p{margin-top:14px;font-size:14.5px;color:rgba(255,255,255,.55);max-width:280px;line-height:1.6;}
+  .footer-col strong{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);margin-bottom:18px;}
+  .footer-col ul{display:flex;flex-direction:column;gap:12px;}
+  .footer-col a{font-size:14.5px;color:rgba(255,255,255,.7);transition:color .2s;}
+  .footer-col a:hover{color:var(--white);}
+  .footer-bottom{padding-top:26px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;font-size:12.5px;color:rgba(255,255,255,.45);}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease), transform .8s var(--ease);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  .wa-float{
+    position:fixed;bottom:26px;right:26px;z-index:90;
+    width:58px;height:58px;border-radius:50%;background:#25D366;
+    display:flex;align-items:center;justify-content:center;color:#fff;
+    box-shadow:0 14px 30px -10px rgba(0,0,0,.4);
+    transition:transform .25s var(--ease);
+  }
+  .wa-float:hover{transform:scale(1.08);}
+
+  @media (max-width:980px){
+    .hero .wrap, .about .wrap, .why .wrap, .contact .wrap{grid-template-columns:1fr;gap:44px;}
+    .services-grid{grid-template-columns:1fr;}
+    .insta-panel{padding:40px 28px;}
+    .footer-top{grid-template-columns:1fr;gap:36px;}
+    .form-row{grid-template-columns:1fr;}
+    .value-grid{grid-template-columns:1fr;}
+    .value-item:nth-child(odd){border-right:none;padding-right:0;}
+    .value-item:nth-child(even){padding-left:0;}
+  }
+  @media (max-width:760px){
+    .nav-links{position:fixed;top:66px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;
+      padding:26px 32px;gap:22px;border-bottom:1px solid rgba(15,42,67,.1);transform:translateY(-140%);transition:transform .35s var(--ease);}
+    .nav-links.open{transform:translateY(0);}
+    .nav-cta{display:none;}
+    .burger{display:flex;}
+    .hero{padding:120px 0 70px;}
+    .insta-head{flex-direction:column;align-items:flex-start;}
+    .insta-panel{flex-direction:column;align-items:flex-start;text-align:left;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#top" class="logo">Toque Final<span>Limpeza</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#instagram">Instagram</a>
+    </div>
+    <a href="#" class="nav-cta wa-link">Pedir orçamento</a>
+    <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div class="reveal in">
+        <div class="eyebrow">Limpeza profissional em Portugal</div>
+        <h1>O toque final que <em>transforma</em> o seu ambiente.</h1>
+        <p class="sub">Soluções profissionais de limpeza residencial, comercial e pós-obras em Portugal — com rigor, pontualidade e atenção a cada detalhe.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary wa-link">
+            Pedir orçamento
+          </a>
+          <a href="#servicos" class="btn btn-ghost">Conheça os nossos serviços</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-lines" aria-hidden="true"></div>
+        <div class="hero-panel p1" aria-hidden="true"></div>
+        <div class="hero-panel p2" aria-hidden="true"></div>
+        <div class="hero-panel p3" aria-hidden="true"></div>
+        <div class="wipe-veil" aria-hidden="true"></div>
+        <div class="hero-tag">
+          <span class="dot"></span>
+          <div><strong>Cuidado em cada detalhe</strong><small>Residencial · Comercial · Pós-obra</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="about reveal" id="sobre">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Sobre nós</div>
+        <h2>Cuidamos do seu espaço como se fosse nosso.</h2>
+        <p class="about-lead">A Toque Final Limpeza dedica-se a oferecer serviços de limpeza com profissionalismo, atenção aos detalhes e compromisso total com a satisfação de cada cliente. Do primeiro contacto ao trabalho concluído, tratamos cada espaço com o rigor que merece.</p>
+      </div>
+      <div class="value-grid">
+        <div class="value-item">
+          <strong>Qualidade</strong>
+          <p>Trabalho executado com rigor e cuidado, do início ao fim de cada serviço.</p>
+        </div>
+        <div class="value-item">
+          <strong>Confiança</strong>
+          <p>Relações duradouras construídas com transparência e responsabilidade.</p>
+        </div>
+        <div class="value-item">
+          <strong>Profissionalismo</strong>
+          <p>Uma equipa séria, organizada e preparada para cada tipo de espaço.</p>
+        </div>
+        <div class="value-item">
+          <strong>Pontualidade</strong>
+          <p>Cumprimos horários combinados, respeitando o seu tempo.</p>
+        </div>
+        <div class="value-item">
+          <strong>Atenção aos detalhes</strong>
+          <p>É no detalhe que se nota a diferença de um trabalho bem feito.</p>
+        </div>
+        <div class="value-item">
+          <strong>Compromisso</strong>
+          <p>Focados na sua satisfação em cada serviço que realizamos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="services" id="servicos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">O que fazemos</div>
+        <h2>Serviços pensados para cada espaço</h2>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 12h18M3 12a9 9 0 0018 0M3 12a9 9 0 0118-0" /><path d="M12 3v9" /></svg>
+          </div>
+          <span class="service-tag">Residencial</span>
+          <h3>Limpeza Residencial</h3>
+          <p>Limpeza completa de casas e apartamentos, deixando cada ambiente mais limpo, organizado e agradável para viver.</p>
+          <a href="#orcamento" class="learn">Pedir orçamento <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+          </div>
+          <span class="service-tag">Comercial</span>
+          <h3>Limpeza Comercial</h3>
+          <p>Serviços de limpeza para empresas, escritórios, lojas e outros espaços comerciais, com organização e discrição.</p>
+          <a href="#orcamento" class="learn">Pedir orçamento <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l6-6M14 4l6 6M4 20l16-16"/><circle cx="7" cy="17" r="1.5"/></svg>
+          </div>
+          <span class="service-tag">Pós-obra</span>
+          <h3>Limpeza Pós-Obra</h3>
+          <p>Limpeza especializada para remover poeira, resíduos e sujidade deixados após obras e remodelações.</p>
+          <a href="#orcamento" class="learn">Pedir orçamento <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUE ESCOLHER -->
+  <section class="why reveal">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Diferenciais</div>
+        <h2>Por que escolher a Toque Final?</h2>
+        <p class="why-lead">Mais do que limpar, cuidamos. Cada serviço é pensado à volta das necessidades reais do cliente, do primeiro contacto ao resultado final.</p>
+      </div>
+      <div class="why-list">
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Atendimento personalizado</strong><p>Cada cliente é ouvido e cada serviço é ajustado às suas necessidades.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Profissionais responsáveis</strong><p>Uma equipa comprometida com a qualidade e a confiança do cliente.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Cuidado com cada detalhe</strong><p>Nada é deixado ao acaso — é no detalhe que se vê o cuidado.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Serviço de qualidade</strong><p>Rigor e consistência em cada trabalho realizado.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Compromisso com o cliente</strong><p>A satisfação de quem confia em nós é a nossa prioridade.</p></div>
+        </div>
+        <div class="why-item">
+          <div class="why-mark">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#C9A876" stroke-width="3"><path d="M5 12l5 5L20 6"/></svg>
+          </div>
+          <div><strong>Orçamento personalizado</strong><p>Propostas ajustadas ao espaço e à necessidade de cada cliente.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal" id="orcamento">
+    <div class="wrap">
+      <div class="eyebrow">Orçamento sem compromisso</div>
+      <h2>O seu espaço merece <em>o melhor</em> cuidado.</h2>
+      <p>Entre em contacto com a Toque Final Limpeza e solicite o seu orçamento — respondemos rapidamente pelo WhatsApp.</p>
+      <a href="#" class="btn btn-gold wa-link">Solicitar orçamento pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="insta reveal" id="instagram">
+    <div class="wrap">
+      <div class="insta-head">
+        <div>
+          <div class="eyebrow">Siga o nosso trabalho</div>
+          <h2>Inspiração direta do nosso dia a dia</h2>
+        </div>
+        <div class="insta-handle">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </div>
+          <div><strong>@toquefinallimpeza.pt</strong><span>Instagram oficial</span></div>
+        </div>
+      </div>
+      <div class="insta-panel">
+        <div class="insta-panel-lines" aria-hidden="true"></div>
+        <div class="insta-panel-text">
+          <strong>@toquefinallimpeza.pt</strong>
+          <span>Acompanhe o nosso trabalho e novidades diretamente no Instagram.</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:24px;">
+          <div class="insta-mark">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </div>
+          <a href="https://www.instagram.com/toquefinallimpeza.pt/" target="_blank" rel="noopener" class="btn btn-gold insta-cta">Siga-nos no Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact reveal" id="contacto">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Contacto</div>
+        <h2>Vamos falar sobre o seu espaço</h2>
+        <p class="contact-lead">Preencha o formulário ou contacte-nos diretamente — respondemos o mais rápido possível.</p>
+        <div class="contact-methods">
+          <a href="#" class="contact-method wa-link">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></span>
+            <div><strong>WhatsApp</strong><span>Resposta rápida para orçamentos</span></div>
+          </a>
+          <a href="https://www.instagram.com/toquefinallimpeza.pt/" target="_blank" rel="noopener" class="contact-method">
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span>
+            <div><strong>Instagram</strong><span>@toquefinallimpeza.pt</span></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="form-panel">
+        <form id="quoteForm">
+          <div class="form-row">
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" required placeholder="O seu nome">
+            </div>
+            <div class="field">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" required placeholder="912 345 678">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="tipo">Tipo de limpeza</label>
+              <select id="tipo" name="tipo">
+                <option>Limpeza Residencial</option>
+                <option>Limpeza Comercial</option>
+                <option>Limpeza Pós-Obra</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="localidade">Localidade</label>
+              <input type="text" id="localidade" name="localidade" required placeholder="Cidade / concelho">
+            </div>
+          </div>
+          <div class="field">
+            <label for="data">Data desejada</label>
+            <input type="date" id="data" name="data">
+          </div>
+          <div class="field">
+            <label for="descricao">Descrição do serviço</label>
+            <textarea id="descricao" name="descricao" placeholder="Conte-nos um pouco sobre o espaço e o que precisa"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Solicitar orçamento</button>
+          <p class="form-note">Ao enviar, será direcionado para o WhatsApp com os dados preenchidos.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-f">Toque Final Limpeza</div>
+        <p>"Limpeza que transforma ambientes."</p>
+      </div>
+      <div class="footer-col">
+        <strong>Navegação</strong>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#orcamento">Orçamento</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <strong>Contacto</strong>
+        <ul>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#" class="wa-link">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/toquefinallimpeza.pt/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Toque Final Limpeza — Todos os direitos reservados.</span>
+      <span>Feito com cuidado, em Portugal.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="wa-float wa-link" aria-label="Contactar via WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.87 9.87 0 004.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.51 2 12.04 2zm5.8 14.02c-.24.68-1.4 1.33-1.93 1.4-.5.07-1.11.1-1.79-.11-.41-.13-.94-.3-1.62-.6-2.85-1.23-4.71-4.1-4.85-4.29-.14-.19-1.17-1.55-1.17-2.96 0-1.4.74-2.09 1-2.38.26-.28.57-.35.76-.35.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.57.81 1.98.88 2.12.07.14.12.31.02.5-.09.19-.14.31-.28.48-.14.16-.29.36-.42.49-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.19.68-.79.87-1.06.19-.28.37-.23.62-.14.26.09 1.63.77 1.9.91.28.14.46.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+</a>
+
+<script>
+  // ---- WhatsApp da Toque Final Limpeza ----
+  const WHATSAPP_NUMBER = "351913480938";
+
+  function buildWhatsAppLink(text){
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  }
+
+  document.querySelectorAll('.wa-link').forEach(el => {
+    el.setAttribute('href', buildWhatsAppLink('Olá! Gostaria de pedir um orçamento de limpeza.'));
+    el.setAttribute('target', '_blank');
+    el.setAttribute('rel', 'noopener');
+  });
+
+  // Mobile nav
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, {threshold:0.15});
+  revealEls.forEach(el => io.observe(el));
+
+  // Form -> WhatsApp
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const nome = document.getElementById('nome').value;
+    const telefone = document.getElementById('telefone').value;
+    const tipo = document.getElementById('tipo').value;
+    const localidade = document.getElementById('localidade').value;
+    const data = document.getElementById('data').value;
+    const descricao = document.getElementById('descricao').value;
+
+    let msg = `Olá! Gostaria de pedir um orçamento de limpeza.\n\n`;
+    msg += `Nome: ${nome}\nTelefone: ${telefone}\nTipo de limpeza: ${tipo}\nLocalidade: ${localidade}\n`;
+    if(data) msg += `Data desejada: ${data}\n`;
+    if(descricao) msg += `Descrição: ${descricao}\n`;
+
+    window.open(buildWhatsAppLink(msg), '_blank');
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
